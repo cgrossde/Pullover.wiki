@@ -5,7 +5,7 @@ Thanks to [@chrishar](https://github.com/chrishar) for figuring this out (see [i
 ```Bash
 # Logfiles
 mkdir /var/local/Pullover
-chown YOURUSER /var/local/Pullover
+chown YOURUSER:YOURGROUP /var/local/Pullover
 ``` 
 
 **Libnotify**
