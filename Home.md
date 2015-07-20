@@ -8,3 +8,4 @@
 * Priority highlighting (different appearance for high priority messages)
 * Write and ship small FAQ 
 * Also add some explanation to settings
+* Acknowledge notifications
