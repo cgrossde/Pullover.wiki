@@ -9,4 +9,4 @@ Thank you for donating.
 
 | Amount | Date       | Donor     |
 |--------|------------|-----------|
-| 2.00 € | 2016/06/05 | Anonym |
+| 2.00 € | 2016/06/05 | joeyrs |
