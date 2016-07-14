@@ -5,9 +5,10 @@ If you want a name or alias listed with your donation, also mention that with th
 
 Thank you for donating.
 
-**Total**(14th July 2016): 22.00 €
+**Total**(14th July 2016): 32.00 €
 
 | Amount | Date       | Donor     |
 |---------|------------|-----------|
 |  2.00 € | 5th June 2016 | joeyrs |
-| 20.00 € | 14th July 2016 | Anonymous |
+| 20.00 € | 14th July 2016 | Kevin Riggle |
+| 10.00 € | 14th July 2016 | Anonymous |
