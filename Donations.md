@@ -7,7 +7,7 @@ Thank you for donating.
 
 **Total**: 32.00 €    
 **Total after Paypal fees**: 29.94 €    
-**Cost Windows CSC**: 17.22 €
+**Cost Windows CSC**: 17.22 €    
 **Money remaining**: 12.72 €    
 (Last updated: 14th July 2016)    
 
