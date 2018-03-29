@@ -1,3 +1,5 @@
+**Update:** I stopped collecting for a code signing certificate. The previous provider Certum increased the fees (89€) and at the moment I don't have the time or donations to go through the process of acquiring a new one. 
+
 I added a donation button to the README because I would like to code sign Pullover. I will list all donations here and buy a code signing certificate (Windows: 17.22€/year) and Apple Developer Membership (99$/year) once enough money was donated.
 
 If you like to donate for a specific platform (win / OS X) just mention it with the donation. 
